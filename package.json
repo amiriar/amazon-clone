@@ -1,0 +1,25 @@
+{
+  "name": "amazon-clone",
+  "version": "1.0.0",
+  "description": "Enterprise-grade microservices-based e-commerce platform",
+  "private": true,
+  "scripts": {
+    "start:dev": "docker-compose up -d",
+    "start:prod": "docker-compose up -d",
+    "stop": "docker-compose down",
+    "stop:volumes": "docker-compose down -v",
+    "logs": "docker-compose logs -f",
+    "logs:gateway": "docker-compose logs -f api-gateway",
+    "seed": "node scripts/seed.js",
+    "health": "node scripts/health-check.js"
+  },
+  "keywords": [
+    "microservices",
+    "nestjs",
+    "e-commerce",
+    "distributed-systems"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
